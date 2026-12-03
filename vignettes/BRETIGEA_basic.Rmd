@@ -3,9 +3,9 @@ title: "Brain cell type proportion analysis using BRETIGEA"
 author: "Andrew McKenzie, Minghui Wang, Bin Zhang"
 date: "`r Sys.Date()`"
 output:
-  pdf_document:
-    number_sections: yes
-    toc: yes
+  rmarkdown::html_vignette:
+    number_sections: true
+    toc: true
 vignette: >
   %\VignetteIndexEntry{Basic BRETIGEA Vignette}
   %\VignetteEngine{knitr::rmarkdown}

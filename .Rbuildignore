@@ -2,3 +2,4 @@
 ^README\.upstream\.md$
 ^NEWS\.md$
 ^LICENSE\.md$
+^upstream-vignette($|/)
